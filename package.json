@@ -1,0 +1,28 @@
+{
+  "name": "closeli-claudecode-mcp",
+  "version": "1.0.0",
+  "description": "MCP server wrapping Claude CLI MCP with response format transformation for Kiro compatibility",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "closeli-claudecode-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "claude",
+    "mcp",
+    "proxy",
+    "kiro",
+    "claude-code"
+  ],
+  "author": "cc",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
